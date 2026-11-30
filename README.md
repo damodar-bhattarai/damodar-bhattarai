@@ -17,7 +17,7 @@ SEO Focus: Laravel Developer Nepal | Freelance Laravel Developer
 ## 👋 Hi, I'm Damodar Bhattarai
 
 I am a **Freelance Laravel Developer based in Nepal**, specializing in **Laravel, PHP, Livewire, FilamentPHP, Vue.js, and MySQL**.  
-I build **scalable, secure, and SEO-friendly web applications**, APIs, admin panels, and SAAS platforms for businesses and startups.
+I build websites, Laravel applications, APIs and administration tools for businesses in Nepal and remote clients.
 
 📍 Location: Nepal  
 🌍 Availability: Remote & Freelance  
@@ -48,25 +48,34 @@ I build **scalable, secure, and SEO-friendly web applications**, APIs, admin pan
 
 ## 🚀 Services I Provide
 
-- Custom **Laravel Web Application Development**
-- **SAAS Platforms & Admin Dashboards**
-- REST API & Backend Development
-- Livewire-based Interactive UI
-- Database Design & Optimization (MySQL)
-- VPS / cPanel Deployment & Maintenance
-- Website Performance & SEO Optimization
+- [Freelance Laravel development](https://damodar.dev/services/laravel-filament): custom applications, Filament administration and existing project support.
+- [Business websites and redesigns](https://damodar.dev/services/websites-ecommerce): editable content, service pages and enquiry workflows.
+- [Flutter app development](https://damodar.dev/services/flutter-applications): mobile workflows, API integration and release preparation.
+- [Laravel APIs and mobile backends](https://damodar.dev/services/apis-mobile-backends).
+- [Hosting management and server support](https://damodar.dev/services/hosting-server-support): deployment, migrations, queues and backup planning.
 
 ---
 
 ## 📌 Featured Work
 
-- **Laravel College Management System** (fees, roles, admissions, Livewire UI)
-- **Domain & Hosting Management System**
-- **E-commerce Platforms**
-- **CMS & Business Dashboards**
-- **Laravel Packages & Reusable Components**
+- [College management system](https://damodar.dev/portfolio/college-management): student administration and college workflows.
+- [Manpower accounting application](https://damodar.dev/portfolio/manpower-accounting): an internal business application.
+- [NCN Delivery website](https://damodar.dev/portfolio/ncn-delivery).
+- [Fintech International CMS](https://damodar.dev/portfolio/fintech-international).
 
-👉 Explore repositories below for real-world implementations.
+The project pages explain the public context; business application access is restricted.
+
+## Open-source packages
+
+- [Filament Settings](https://github.com/damodar-bhattarai/filament-settings): a tabbed settings management plugin, also listed in the [Filament plugin directory](https://filamentphp.com/plugins/damodar-bhattarai-settings).
+- [Settings](https://github.com/damodar-bhattarai/settings): database-backed application settings with caching.
+
+## Development notes
+
+- [Laravel queue failures: a recovery checklist](https://damodar.dev/blogs/laravel-queue-failure-recovery).
+- [Moving spreadsheet data into Laravel with Filament](https://damodar.dev/blogs/laravel-filament-csv-import).
+
+[Send a project brief](https://damodar.dev/contact) with your current setup, the problem you want to solve and the first release you need.
 
 ---
 
@@ -100,10 +109,4 @@ I build **scalable, secure, and SEO-friendly web applications**, APIs, admin pan
 
 ---
 
-### 🔍 SEO Keywords
-
-Laravel Developer Nepal · Freelance Laravel Developer · PHP Developer · Full-Stack Web Developer · Livewire Developer · FilamentPHP · MySQL · Remote Developer
-
----
-
-_Last updated: 2026-01-02_
+_Last updated: 2026-11-30_
