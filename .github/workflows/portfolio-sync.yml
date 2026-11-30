@@ -1,0 +1,44 @@
+name: Sync portfolio profile
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+    - cron: '43 3 * * *'
+  workflow_dispatch:
+    inputs:
+      section:
+        description: Profile sections to refresh
+        type: choice
+        default: all
+        options: [all, catalogue, blogs]
+  push:
+    branches: [main]
+    paths: ['.github/scripts/**', '.github/workflows/portfolio-sync.yml']
+permissions:
+  contents: write
+concurrency:
+  group: portfolio-profile-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test feed handling
+        run: python3 -m unittest discover -s .github/scripts -p 'test_*.py'
+      - name: Refresh weekly services and projects
+        if: github.event_name == 'push' || github.event.schedule == '17 3 * * 1' || (github.event_name == 'workflow_dispatch' && inputs.section != 'blogs')
+        run: python3 .github/scripts/sync_profile.py --section catalogue
+      - name: Refresh latest articles every two days
+        if: github.event_name == 'push' || github.event.schedule == '43 3 * * *' || (github.event_name == 'workflow_dispatch' && inputs.section != 'catalogue')
+        run: python3 .github/scripts/sync_profile.py --section blogs --respect-cadence
+      - name: Commit profile updates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md .github/profile-sync-state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh profile from damodar.dev"
+            git push
+          fi

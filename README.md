@@ -48,20 +48,38 @@ I build websites, Laravel applications, APIs and administration tools for busine
 
 ## 🚀 Services I Provide
 
-- [Freelance Laravel development](https://damodar.dev/services/laravel-filament): custom applications, Filament administration and existing project support.
-- [Business websites and redesigns](https://damodar.dev/services/websites-ecommerce): editable content, service pages and enquiry workflows.
-- [Flutter app development](https://damodar.dev/services/flutter-applications): mobile workflows, API integration and release preparation.
-- [Laravel APIs and mobile backends](https://damodar.dev/services/apis-mobile-backends).
-- [Hosting management and server support](https://damodar.dev/services/hosting-server-support): deployment, migrations, queues and backup planning.
+<!-- portfolio:services:start -->
+- [Freelance Laravel developer in Nepal](https://damodar.dev/services/laravel-filament): Hire a freelance Laravel developer in Kathmandu for custom applications, Filament admin panels, APIs and support for an existing Laravel project.
+- [Freelance web developer in Nepal](https://damodar.dev/services/websites-ecommerce): Business websites, website redesigns and editable content from a freelance web developer in Kathmandu, Nepal. Plan a site around your customers and enquiries.
+- [APIs & mobile backends](https://damodar.dev/services/apis-mobile-backends): A dependable connection between your app and its data.
+- [Flutter app development in Nepal](https://damodar.dev/services/flutter-applications): Flutter app development for Android and iOS, with business workflows, API integration and release preparation. Work with a developer based in Kathmandu, Nepal.
+- [NativePHP desktop applications](https://damodar.dev/services/nativephp-desktop): Bring a Laravel workflow to the desktop.
+- [Maintenance & performance](https://damodar.dev/services/maintenance-performance): Make an existing application easier to use and maintain.
+- [Hosting management and Laravel server support](https://damodar.dev/services/hosting-server-support): Website hosting management, Laravel deployment, migrations and server support. Plan DNS, HTTPS, queues, scheduled tasks and backup responsibilities.
+- [Domain setup](https://damodar.dev/services/domains): Make your domain point to the right place.
+- [Domain email setup](https://damodar.dev/services/email): Email that belongs to your business.
+<!-- portfolio:services:end -->
 
 ---
 
 ## 📌 Featured Work
 
-- [College management system](https://damodar.dev/portfolio/college-management): student administration and college workflows.
-- [Manpower accounting application](https://damodar.dev/portfolio/manpower-accounting): an internal business application.
-- [NCN Delivery website](https://damodar.dev/portfolio/ncn-delivery).
-- [Fintech International CMS](https://damodar.dev/portfolio/fintech-international).
+<!-- portfolio:projects:start -->
+- [College Management System](https://damodar.dev/portfolio/college-management): Student administration and college workflows.
+- [Merowish shopping platform](https://damodar.dev/portfolio/merowish): A cross-border shopping website with a staff administration panel for orders and payments.
+- [Ecommerce design demonstration](https://damodar.dev/portfolio/ecommerce-design): A storefront interface exploring product browsing.
+- [Cafe POS](https://damodar.dev/portfolio/cafe-pos): A restaurant application connecting table service, orders and kitchen preparation.
+- [NCN Delivery](https://damodar.dev/portfolio/ncn-delivery): A courier and delivery business website.
+- [Namaste Cargo Nepal](https://damodar.dev/portfolio/namaste-cargo-nepal): A cargo and courier website with shipment booking and tracking entry points.
+- [Eagle Manpower](https://damodar.dev/portfolio/eagle-manpower): A public website for a manpower business.
+- [Nepal Aaja](https://damodar.dev/portfolio/nepal-aaja): A Nepali news website organised around articles, reporting and topic sections.
+- [Manpower accounting application](https://damodar.dev/portfolio/manpower-accounting): An accounting tool for internal business work.
+- [Nature Trail](https://damodar.dev/portfolio/nature-trail): A trekking and travel website presenting trips, destinations and itinerary information.
+- [Gurkhas Himalayan Hydro](https://damodar.dev/portfolio/gurkhas-himalayan-hydro): A corporate hydropower website for company information, project updates and public notices.
+- [Happy Hours](https://damodar.dev/portfolio/happy-hours): A toy shop website with product categories and browsing for customers in Nepal.
+- [Nepal Calls You](https://damodar.dev/portfolio/nepal-calls-you): A trekking website presenting Himalayan routes, trip details and travel enquiries.
+- [Local to Globe](https://damodar.dev/portfolio/local-to-globe): An online catalogue bringing Nepali food, clothing and handicrafts to shoppers.
+<!-- portfolio:projects:end -->
 
 The project pages explain the public context; business application access is restricted.
 
@@ -72,8 +90,15 @@ The project pages explain the public context; business application access is res
 
 ## Development notes
 
-- [Laravel queue failures: a recovery checklist](https://damodar.dev/blogs/laravel-queue-failure-recovery).
-- [Moving spreadsheet data into Laravel with Filament](https://damodar.dev/blogs/laravel-filament-csv-import).
+<!-- portfolio:blogs:start -->
+- [Website Redesign in Nepal: A URL, SEO and Enquiry Checklist](https://damodar.dev/blogs/website-redesign-nepal-seo-enquiry-checklist)
+- [Freelance Laravel Developer in Nepal: An Existing App Handover Checklist](https://damodar.dev/blogs/freelance-laravel-developer-nepal-app-handover)
+- [Website Development Cost in Nepal: How to Compare Quotes](https://damodar.dev/blogs/website-development-cost-nepal-compare-quotes)
+- [How to Register a Free .com.np Domain in Nepal: Step-by-Step Guide](https://damodar.dev/blogs/how-to-register-a-free-comnp-domain-in-nepal-step-by-step-guide-4bhp9w)
+- [Laravel Queue Failures: A Recovery Checklist for Business Apps](https://damodar.dev/blogs/laravel-queue-failure-recovery)
+<!-- portfolio:blogs:end -->
+
+Services and projects sync weekly from my portfolio. Latest articles refresh every two days.
 
 [Send a project brief](https://damodar.dev/contact) with your current setup, the problem you want to solve and the first release you need.
 
