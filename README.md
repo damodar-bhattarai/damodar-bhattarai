@@ -26,10 +26,16 @@ I build websites, Laravel applications, APIs and administration tools for busine
 
 ## Find me elsewhere
 
+- [Facebook](https://www.facebook.com/albin.bhattarai.90)
+- [Instagram](https://www.instagram.com/whois__albin/)
+- [GitHub](https://github.com/damodar-bhattarai)
+- [LinkedIn](https://www.linkedin.com/in/bhattaraidamodar/)
 - [Medium](https://medium.com/@damodar.bhattarai.1999)
 - [DEV Community](https://dev.to/damodar_dev)
 - [Quora](https://www.quora.com/profile/Damodar-Bhattarai-23)
 - [Reddit](https://www.reddit.com/user/damodar-dev/)
+
+[Google Business Profile on Google Maps](https://www.google.com/maps?cid=16078711348901993929)
 
 ---
 
