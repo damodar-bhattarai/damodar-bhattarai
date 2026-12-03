@@ -24,6 +24,13 @@ I build websites, Laravel applications, APIs and administration tools for busine
 📧 Email: work@damodar.dev  
 🌐 Website: https://damodar.dev
 
+## Find me elsewhere
+
+- [Medium](https://medium.com/@damodar.bhattarai.1999)
+- [DEV Community](https://dev.to/damodar_dev)
+- [Quora](https://www.quora.com/profile/Damodar-Bhattarai-23)
+- [Reddit](https://www.reddit.com/user/damodar-dev/)
+
 ---
 
 ## 🏷️ Tech Stack & Tools
