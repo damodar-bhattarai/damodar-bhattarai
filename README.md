@@ -90,7 +90,7 @@ I build websites, Laravel applications, APIs and administration tools for busine
 - [Nature Trail](https://damodar.dev/portfolio/nature-trail): A trekking and travel website presenting trips, destinations and itinerary information.
 - [Gurkhas Himalayan Hydro](https://damodar.dev/portfolio/gurkhas-himalayan-hydro): A corporate hydropower website for company information, project updates and public notices.
 - [Happy Hours](https://damodar.dev/portfolio/happy-hours): A toy shop website with product categories and browsing for customers in Nepal.
-- [Nepal Calls You](https://damodar.dev/portfolio/nepal-calls-you): A trekking website presenting Himalayan routes, trip details and travel enquiries.
+- [Nepal Calls You](https://damodar.dev/portfolio/nepal-calls-you): A travel website where visitors compare guided treks, wildlife safaris and cultural tours in Nepal.
 - [Local to Globe](https://damodar.dev/portfolio/local-to-globe): An online catalogue bringing Nepali food, clothing and handicrafts to shoppers.
 <!-- portfolio:projects:end -->
 
