@@ -62,15 +62,15 @@ I build websites, Laravel applications, APIs and administration tools for busine
 ## 🚀 Services I Provide
 
 <!-- portfolio:services:start -->
-- [Freelance Laravel developer in Nepal](https://damodar.dev/services/laravel-filament): Hire a freelance Laravel developer in Kathmandu for custom applications, Filament admin panels, APIs and support for an existing Laravel project.
-- [Freelance web developer in Nepal](https://damodar.dev/services/websites-ecommerce): Business websites, website redesigns and editable content from a freelance web developer in Kathmandu, Nepal. Plan a site around your customers and enquiries.
-- [APIs & mobile backends](https://damodar.dev/services/apis-mobile-backends): A dependable connection between your app and its data.
-- [Flutter app development in Nepal](https://damodar.dev/services/flutter-applications): Flutter app development for Android and iOS, with business workflows, API integration and release preparation. Work with a developer based in Kathmandu, Nepal.
-- [NativePHP desktop applications](https://damodar.dev/services/nativephp-desktop): Bring a Laravel workflow to the desktop.
-- [Maintenance & performance](https://damodar.dev/services/maintenance-performance): Make an existing application easier to use and maintain.
-- [Hosting management and Laravel server support](https://damodar.dev/services/hosting-server-support): Website hosting management, Laravel deployment, migrations and server support. Plan DNS, HTTPS, queues, scheduled tasks and backup responsibilities.
-- [Domain setup](https://damodar.dev/services/domains): Make your domain point to the right place.
-- [Domain email setup](https://damodar.dev/services/email): Email that belongs to your business.
+- [Freelance Laravel Developer in Nepal](https://damodar.dev/services/laravel-filament): Hire a freelance Laravel developer in Kathmandu for custom Laravel applications, PHP development, Filament admin panels, APIs and support for existing business software.
+- [Freelance Web Development & Website Design in Nepal](https://damodar.dev/services/websites-ecommerce): I provide freelance web development and website design in Nepal for business websites, ecommerce projects and redesigns with responsive layouts, editable content and clear enquiry paths.
+- [REST API & Backend Development Services in Nepal](https://damodar.dev/services/apis-mobile-backends): I develop REST APIs and Laravel backends for web applications, mobile apps and third-party integrations, with authentication, validation and clear access rules.
+- [Mobile App Development in Nepal with Flutter](https://damodar.dev/services/flutter-applications): I provide mobile app development with Flutter for Android and iOS, including customer-facing and staff apps, API integration, device testing and release preparation.
+- [Custom Desktop Application Development with NativePHP](https://damodar.dev/services/nativephp-desktop): Plan custom desktop business software using Laravel and NativePHP, with a review of desktop workflows, local data, supported operating systems and packaging.
+- [Website Maintenance & Laravel Performance Optimization](https://damodar.dev/services/maintenance-performance): Get help maintaining an existing website or Laravel application, from bug fixes and PHP upgrades to slow pages, database queries and planned support.
+- [Web Hosting Management & Laravel Server Support](https://damodar.dev/services/hosting-server-support): Get help with website hosting management, Laravel deployment, server configuration, migrations, DNS, HTTPS, queues, scheduled tasks and backup planning.
+- [Domain setup](https://damodar.dev/services/domains): Connect your domain to your website with DNS configuration, HTTPS and preferred-host checks, including planning for a website migration.
+- [Domain email setup](https://damodar.dev/services/email): Set up business email on your own domain, including mailbox configuration, DNS authentication and application mail delivery checks.
 <!-- portfolio:services:end -->
 
 ---
