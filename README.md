@@ -104,11 +104,11 @@ The project pages explain the public context; business application access is res
 ## Development notes
 
 <!-- portfolio:blogs:start -->
+- [Trekking Website Development in Nepal — Enquiry or Online Booking?](https://damodar.dev/blogs/trekking-website-development-nepal)
 - [Ecommerce Website Development in Nepal — What Should It Cost?](https://damodar.dev/blogs/ecommerce-website-development-nepal)
 - [How to Choose a Web Developer in Kathmandu in 30 Minutes](https://damodar.dev/blogs/how-to-choose-web-developer-kathmandu)
 - [Freelance Web Developer vs Web Development Company in Nepal](https://damodar.dev/blogs/freelance-web-developer-vs-company-nepal)
 - [Cash on Delivery in Nepal: How to Reconcile Courier Payouts in Laravel](https://damodar.dev/blogs/cash-on-delivery-reconciliation-nepal)
-- [What to Send a Laravel Developer in Nepal Before Asking for a Quote](https://damodar.dev/blogs/laravel-developer-nepal-project-brief)
 <!-- portfolio:blogs:end -->
 
 Services and projects sync weekly from my portfolio. Latest articles refresh every two days.
